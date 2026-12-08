@@ -36,6 +36,8 @@ make                      # builds proj5.x from Makefile
 
 ## Screenshots
 
+Make & Menu Interface
+
 ![Make & Menu Interface](images/make_&_menu_ui.png)
 
 ## Complexity Analysis
