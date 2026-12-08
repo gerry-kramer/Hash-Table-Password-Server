@@ -40,6 +40,10 @@ Make & Menu Interface
 
 ![Make & Menu Interface](images/make_&_menu_ui.png)
 
+Outtest1 Contents
+
+![Outtest1 Contents](images/outtest1_contents.png)
+
 ## Complexity Analysis
 
 As documented in `assignment6_p5.txt`:
