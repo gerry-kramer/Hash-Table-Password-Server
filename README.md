@@ -34,6 +34,10 @@ make                      # builds proj5.x from Makefile
 ./proj5.x < test1         # runs taking a test file as input
 ```
 
+## Screenshots
+
+![Make & Menu Interface](images/make_&_menu_ui.png)
+
 ## Complexity Analysis
 
 As documented in `assignment6_p5.txt`:
